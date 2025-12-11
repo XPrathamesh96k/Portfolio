@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vCard - Personal Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.png" alt="Prathamesh Gaikwad" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title=" Prathamesh Gaikwad "> Prathamesh Gaikwad </h1>
+
+          <p class="title">Web Developer | Data Analyst</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:gprathamesh010@gmail.com" class="contact-link">gprathamesh010@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+91 9325624764" class="contact-link">+91 9325624764</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+
+              <time datetime="1982-06-23">28 Dec 2002</time>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Vita, Maharashtra</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/prathamesh-gaikwad-57644b233" class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://github.com/XPrathamesh96k" class="social-link">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.facebook.com/share/1MxC2bSxu3/" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.instagram.com/_.prathamesh96k._?igsh=MmIzODJicHQ2emd6" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Motivated and detail-oriented MCA student with database management and web technologies. Seeking a
+            challenging role in a dynamic organization where I can apply my technical skills, enhance my knowledge, and
+            contribute to innovative projects while growing professionally in the field of IT. Quick learner with
+            problem-solving and debugging skills.
+
+          </p>
+
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">What i'm doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg
+                " alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web design</h4>
+
+                <p class="service-item-text">
+                  The modern design made at a professional level.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web development</h4>
+
+                <p class="service-item-text">
+                  High-quality development of sites.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Data Analyst icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Data Analyst</h4>
+
+                <p class="service-item-text">
+                  Actively building hands-on skills in:
+
+                  Data Cleaning & Preparation (Excel, SQL, Python),
+
+                  Dashboard & Report Creation in PowerBi,
+
+                  Statistical Analysis & Business Insights,
+
+                  Database Management (MySQL, SQL Server)
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg
+                " alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Software Engineering</h4>
+
+                <p class="service-item-text">
+                  Understanding SDLC concepts for building my profile.
+                </p>
+              </div>
+
+            </li>
+          </ul>
+
+        </section>
+      </article>
+
+
+
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Rajarambapu Institute of Technology, Rajaramnagar</h4>
+
+              <span>2024 — 2026</span>
+
+              <p class="timeline-text">
+                My MCA program at RIT includes comprehensive coursework in software development (Java, Python), Data
+                technologies (DBMS, Data Mining, ML), Networking (CN), Cloud Computing, and Research
+                Methodology, Business Model
+                helping me build a strong technical foundation.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Smt.Kasturbai Walchand College, Sangli</h4>
+
+              <span>2021 — 2024</span>
+
+              <p class="timeline-text">
+                I completed my Bachelor of Computer Science from Smt. Kasturbai Walchand College, Sangli, where I
+                developed strong foundations in programming, algorithms, mathematics, and database systems.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Modern Education Society College ,Vita</h4>
+
+              <span>2020 — 2021</span>
+
+              <p class="timeline-text">
+                I completed my Higher Secondary Education in the Science stream (PCM) from Modern Education Society
+                College, Vita, which helped me build strong analytical and mathematical foundations.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Adarsh Public School ,Vita</h4>
+
+              <span>2018 — 2019</span>
+
+              <p class="timeline-text">
+                I completed my Higher Secondary Education in the Science stream (PCM) from Modern Education Society
+                College, Vita, which helped me build strong analytical and mathematical foundations.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Projects</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Personal Financial Analysis Dashboard - Excel</h4>
+
+              <span>Oct-Nov 2025</span>
+
+              <p class="timeline-text">
+                Created a comprehensive dashboard to analyze monthly income, expenses, and cash flow.
+                Used pivot tables, Power Query, conditional formatting, and slicers to build interactive visualizations.
+                Implemented category-based analysis, weekly spending trends, inflow/outflow charts, and top expense
+                breakdowns for better financial insights
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Task Manager App</h4>
+
+              <span>Sep-Oct 2025</span>
+
+              <p class="timeline-text">
+                Technologies Used : HTML, CSS, JavaScript and Bootstrap
+                Built a responsive web app with features to add, edit, delete, and complete tasks.
+                Used Local Storage for data persistence and Bootstrap for a clean UI.
+                Executed alerts, validation, and dynamic DOM updates for better UX.
+
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">User Registration & Login and User Management System with Admin panel
+              </h4>
+
+              <span>Jan-March 2025</span>
+
+              <p class="timeline-text">
+                Technologies Used: PHP, HTML, JavaScript & MySQL for database.
+                User Module -
+                In user module, user can register after registration user can log in with own email id and password.
+                If a user forgets their password, they can request a reset using their registered email ID.
+                Admin PanelAdmin can manage all registered users. Admin can update the user information and delete the
+                user.
+                Admin can change their own password.
+              </p>
+
+            </li>
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Car Rental Management System
+              </h4>
+
+              <span>Sep-Jan 2024</span>
+
+              <p class="timeline-text">
+                Technologies Used : C# (Backend), ASP.NET (Frontend), SQL Server (Database)
+                Developed a desktop-based Car Rental Management System to manage end-to-end operations
+                including Car Details, Customer Details, Driver Details, Driver Payment, Customer Payment,
+                Booking and Cancellation.
+                Developed backend logic for all core functionalities and SQL server for data storage.
+                Created stored procedures and triggers for efficient data operations and business rules. Applied
+                exception handling, data validation, and secure user authentication.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Java</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Python</h5>
+                <data value="75">75%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">SQL</h5>
+                <data value="75">75%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">HTML & CSS</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">JavaScript</h5>
+                <data value="50">50%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 50%;"></div>
+              </div>
+
+            </li>
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">C++</h5>
+                <data value="50">50%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 50%;"></div>
+              </div>
+
+            </li>
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Design Understanding</h5>
+                <data value="90">90%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+
+            <!-- <li class="filter-item">
+              <button data-filter-btn>Data Analyst</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Car Rental Management System</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Task Manager App</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>User Registration & Login and User Management System with Admin panel</button>
+            </li> -->
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-select-value>Select category</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Data Analyst</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Car Rental Management System</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Task Manager App</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>User Registration & Login and User Management System with Admin panel</button>
+              </li>
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item  active" data-filter-item data-category="Excel">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img
+                    src="D:\Project\Portfolio Project using HTML & CSS\Portfolio using HTML & CSS\vcard-personal-portfolio-master\assets\images\Screenshot 2025-12-05 145219.png"
+                    alt="personal financial dashboard" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Personal Financial Dashboard</h3>
+
+                <p class="project-category">Excel</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="Web Development">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img
+                    src="D:\Project\Portfolio Project using HTML & CSS\Portfolio using HTML & CSS\vcard-personal-portfolio-master\assets\images\Screenshot 2025-12-10 221352.png"
+                    alt="Car Rental Management System" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Car Rental Management System</h3>
+
+                <p class="project-category">Web development</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="Front end web development">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img
+                    src="D:\Project\Portfolio Project using HTML & CSS\Portfolio using HTML & CSS\vcard-personal-portfolio-master\assets\images\Screenshot 2025-12-10 225134.png"
+                    alt="Task Manager App" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Task Manager App</h3>
+
+                <p class="project-category">Front end web development</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="Web Development">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img
+                    src="D:\Project\Portfolio Project using HTML & CSS\Portfolio using HTML & CSS\vcard-personal-portfolio-master\assets\images\Screenshot 2025-12-10 230540.png"
+                    alt="User Registration System" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">User Registration System</h3>
+
+                <p class="project-category">Web Development</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="Front end web development">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img
+                    src="D:\Project\Portfolio Project using HTML & CSS\Portfolio using HTML & CSS\vcard-personal-portfolio-master\assets\images\Screenshot 2025-12-10 234150.png"
+                    alt="spidercursor." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Spider Cursor</h3>
+
+                <p class="project-category">Front end web development</p>
+
+              </a>
+            </li>
+
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15237.33593991989!2d74.71078622681064!3d17.299427474349823!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc15b0e2d34ea31%3A0xb49cc6514c462b7d!2sBalawadi%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1765448659734!5m2!1sen!2sin"
+              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Contact Form</h3>
+
+          <form action="#" class="form" data-form>
+
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
+
+              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
